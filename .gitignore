@@ -1,0 +1,16 @@
+# Secrets : la clé API ne part jamais sur GitHub
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Divers
+.DS_Store
+*.log

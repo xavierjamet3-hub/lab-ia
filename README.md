@@ -6,7 +6,7 @@ Le parcours complet (blocs, labs, compléments) est dans mon QG : `apprendre/09-
 ## Les labs
 | Lab | Dossier | Ce que je construis | Statut |
 |---|---|---|---|
-| 1 | [lab-1-copilote](lab-1-copilote/) | Le copilote d'astreinte : tokens, appels, JSON, cache, RAG sur les runbooks, évaluation | ☐ à démarrer |
+| 1 | [lab-1-copilote](lab-1-copilote/) | Le copilote d'astreinte : tokens, appels, JSON, cache, RAG sur les runbooks, évaluation | ✅ fait le 05/12/2026 |
 | 2 | — | Un agent avec un serveur MCP | ☐ plus tard |
 | 3 | — | Héberger un modèle (Ollama, Kubernetes) | ☐ plus tard |
 | 4 | — | La plateforme (passerelle, traces, SLO) | ☐ plus tard |
